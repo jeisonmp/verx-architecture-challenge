@@ -1,3 +1,13 @@
+# [1.0.0-beta.6](https://github.com/jeisonmp/verx-architecture-challenge/compare/v1.0.0-beta.5...v1.0.0-beta.6) (2026-11-29)
+
+
+### Features
+
+* arquiva arquivos de TDD - BYOI ([850fe7d](https://github.com/jeisonmp/verx-architecture-challenge/commit/850fe7d6f36fc45e86111b35a92cea84f530af8a))
+* US-001 - Schema do banco + modelo de domínio (Flyway) ([2979667](https://github.com/jeisonmp/verx-architecture-challenge/commit/29796675f24b3c4ed44500ec44fd70f0d6bf653c))
+* US-002 - Endpoint POST /lancamentos com Transactional Outbox ([008880d](https://github.com/jeisonmp/verx-architecture-challenge/commit/008880d535de023689d4040d73eb1588229d224c))
+* US-003 - Outbox worker (relay) — publica no Kafka ([00aebc4](https://github.com/jeisonmp/verx-architecture-challenge/commit/00aebc4fe8439025378ebdbf73a527c35eab63c9))
+
 # [1.0.0-beta.5](https://github.com/jeisonmp/verx-architecture-challenge/compare/v1.0.0-beta.4...v1.0.0-beta.5) (2026-11-20)
 
 

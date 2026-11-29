@@ -1,0 +1,10 @@
+Feature: 2026-11-29-1-sprint2-lancamentos-outbox
+Project: lancamentos
+Branch: ralph/sprint2-lancamentos-outbox
+Description: Sprint 2 — Microsserviço A · Lançamentos (POST /lancamentos + Transactional Outbox)
+Completed: 2026-11-29
+
+Stories:
+- [x] US-001: Schema do banco + modelo de domínio (Flyway)
+- [x] US-002: Endpoint POST /lancamentos com Transactional Outbox
+- [x] US-003: Outbox worker (relay) — publica no Kafka
